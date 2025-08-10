@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Grid Template</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container py-5">
+        <h1 class="mb-4 text-center">Bootstrap Grid Example</h1>
+        <p class="text-center mb-5">
+            This template demonstrates how to use Bootstrap's grid system to create responsive layouts.
+        </p>
+
+        <!-- Grid Example -->
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="p-4 bg-primary text-white rounded shadow-sm text-center">
+                    <h4>Column 1</h4>
+                    <p>Uses <code>col-md-4</code> for medium devices and up.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-4 bg-success text-white rounded shadow-sm text-center">
+                    <h4>Column 2</h4>
+                    <p>Responsive and easy to customize.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-4 bg-warning text-dark rounded shadow-sm text-center">
+                    <h4>Column 3</h4>
+                    <p>Stacked on smaller screens, side-by-side on larger.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nested Grid Example -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="p-3 border rounded">
+                    <h5>Nested Grid</h5>
+                    <div class="row">
+                        <div class="col-6 col-lg-3">
+                            <div class="bg-light p-2 text-center rounded">Nested 1</div>
+                        </div>
+                        <div class="col-6 col-lg-3">
+                            <div class="bg-light p-2 text-center rounded">Nested 2</div>
+                        </div>
+                        <div class="col-6 col-lg-3">
+                            <div class="bg-light p-2 text-center rounded">Nested 3</div>
+                        </div>
+                        <div class="col-6 col-lg-3">
+                            <div class="bg-light p-2 text-center rounded">Nested 4</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid Info -->
+        <div class="mt-5">
+            <h3>About Bootstrap Grid</h3>
+            <ul>
+                <li>12-column responsive system</li>
+                <li>Columns stack vertically on smaller screens</li>
+                <li>Use <code>row</code> and <code>col-*</code> classes for layout</li>
+                <li>Supports nesting and spacing utilities</li>
+            </ul>
+        </div>
+    </div>
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
